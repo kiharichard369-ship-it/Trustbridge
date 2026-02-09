@@ -1,0 +1,68 @@
+@media (max-width: 768px) {
+  .admin-dashboard {
+    padding: 15px;
+  }
+
+  .dashboard-header {
+    flex-direction: column;
+  }
+
+  .dashboard-header-actions {
+    flex-direction: column;
+    width: 100%;
+  }
+
+  .refresh-controls {
+    width: 100%;
+    flex-direction: column;
+  }
+
+  .stats-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .quick-actions-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .modal-content {
+    width: 95%;
+    max-height: 95vh;
+  }
+
+  .data-table {
+    font-size: 12px;
+  }
+
+  .data-table th, .data-table td {
+    padding: 10px;
+  }
+
+  .pagination-controls {
+    flex-wrap: wrap;
+  }
+}
+@media (max-width: 768px) {
+  .vq-header, .aum-header, .fam-header, .mi-header, .lam-header {
+    flex-direction: column;
+  }
+
+  .fam-filters {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .trend-controls {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .category-table, .trend-table {
+    font-size: 12px;
+  }
+
+  .category-table th, .trend-table th,
+  .category-table td, .trend-table td {
+    padding: 10px;
+  }
+}

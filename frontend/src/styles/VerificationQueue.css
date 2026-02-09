@@ -1,0 +1,50 @@
+.verification-queue {
+  padding: 30px;
+  max-width: 1400px;
+  margin: 0 auto;
+}
+
+.vq-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  margin-bottom: 30px;
+  gap: 20px;
+}
+
+.vq-header h1 {
+  font-size: 28px;
+  margin: 0;
+  color: #333;
+}
+
+.vq-filters {
+  margin-bottom: 20px;
+}
+
+.status-filter {
+  display: flex;
+  gap: 10px;
+}
+
+.status-btn {
+  padding: 8px 16px;
+  border: 2px solid #ddd;
+  background: white;
+  border-radius: 4px;
+  cursor: pointer;
+  font-size: 14px;
+  font-weight: 500;
+  transition: all 0.2s ease;
+  color: #666;
+}
+
+.status-btn:hover {
+  border-color: #4CAF50;
+}
+
+.status-btn.active {
+  background: #4CAF50;
+  color: white;
+  border-color: #4CAF50;
+}
